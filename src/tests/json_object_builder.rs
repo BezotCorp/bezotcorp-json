@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/json_object_builder.rs
 use crate::Json;
 use crate::json_object_builder::JsonObjectBuilder;
 

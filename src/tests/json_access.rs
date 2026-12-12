@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/json_access.rs
 use crate::Json;
 use crate::JsonObject;
 use crate::json_access::JsonAccess;

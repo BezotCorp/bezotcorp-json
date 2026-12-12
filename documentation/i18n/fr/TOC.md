@@ -1,6 +1,6 @@
 # Documentation Index (FR)
 
-Langue : [English](../../TOC.md) | **Francais**
+Langue : [English](../../TOC.md) | **Français**
 
 ## Statut
 

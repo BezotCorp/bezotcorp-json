@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/serialization/json_seq_serializer.rs
 use crate::{Json, json_error::JsonError};
 use serde::ser::{Serialize, SerializeSeq, SerializeTuple, SerializeTupleStruct};
 

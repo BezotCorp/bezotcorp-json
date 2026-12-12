@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/json_comparison.rs
 use crate::json::Json;
 use crate::json_comparison::JsonComparison;
 

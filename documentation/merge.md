@@ -17,7 +17,7 @@ This module provides utilities for combining, comparing, and transforming JSON s
 ## Merging Strategies
 
 ```rust
-use common_json::{pjson, merge, MergeStrategy, JsonAccess};
+use bezotcorp_json::{pjson, merge, MergeStrategy, JsonAccess};
 
 let base = pjson!({
     name: "app",
@@ -44,7 +44,7 @@ assert_eq!(merged.get_field("tags").expect("tags").as_array().expect("array").le
 ## Diff and Comparison
 
 ```rust
-use common_json::{pjson, contains, JsonComparison};
+use bezotcorp_json::{pjson, contains, JsonComparison};
 
 let old = pjson!({ name: "v1", count: 10 });
 let new = pjson!({ name: "v2", count: 10, extra: true });
@@ -61,7 +61,7 @@ assert!(contains(&haystack, &pjson!({ user: { name: "Alice"} })));
 ## Flatten / Unflatten
 
 ```rust
-use common_json::{pjson, flatten, unflatten, JsonAccess};
+use bezotcorp_json::{pjson, flatten, unflatten, JsonAccess};
 
 let nested = pjson!({
     user: {

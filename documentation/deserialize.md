@@ -28,7 +28,7 @@ This module provides two approaches for deserializing JSON:
 ### Example for Parse vs Deserialization
 
 ```rust
-use common_json::{parse, from_str, Json, JsonAccess};
+use bezotcorp_json::{parse, from_str, Json, JsonAccess};
 use serde::Deserialize;
 
 #[derive(Deserialize)]
@@ -55,7 +55,7 @@ The trait is automatically implemented for any type `T: DeserializeOwned`.
 ### Example for JsonDeserializable Trait
 
 ```rust
-use common_json::JsonDeserializable;
+use bezotcorp_json::JsonDeserializable;
 use serde::Deserialize;
 
 #[derive(Deserialize)]
@@ -70,7 +70,7 @@ assert_eq!(config.port, 8080);
 ### `parse`
 
 ```rust
-use common_json::{parse, JsonAccess};
+use bezotcorp_json::{parse, JsonAccess};
 
 let json = parse(r#"{"name": "Alice", "age": 30}"#).expect("Failed to parse JSON string");
 assert_eq!(json.get_field("name").expect("Missing 'name'").as_str(), Some("Alice"));
@@ -80,16 +80,16 @@ assert_eq!(json.get_field("age").expect("Missing 'age'").as_i64(), Some(30));
 ### `parse_bytes`
 
 ```rust
-use common_json::parse_bytes;
+use bezotcorp_json::{parse_bytes, JsonAccess};
 
 let json = parse_bytes(br#"[1, 2, 3]"#).expect("parse bytes");
-assert_eq!(json[0], 1);
+assert_eq!(json.get_index(0).expect("first element").as_i64(), Some(1));
 ```
 
 ### `parse_reader`
 
 ```rust
-use common_json::{parse_reader, JsonAccess};
+use bezotcorp_json::{parse_reader, JsonAccess};
 use std::io::Cursor;
 
 let cursor = Cursor::new(br#"{"key": "value"}"#);
@@ -100,7 +100,7 @@ assert_eq!(json.get_field("key").expect("Missing 'key'").as_str(), Some("value")
 ### `from_json`
 
 ```rust
-use common_json::{from_json, pjson};
+use bezotcorp_json::{from_json, pjson};
 use serde::Deserialize;
 
 #[derive(Deserialize)]
@@ -114,7 +114,7 @@ assert_eq!(user.name, "Alice");
 ### `from_str`
 
 ```rust
-use common_json::from_str;
+use bezotcorp_json::from_str;
 use serde::Deserialize;
 
 #[derive(Deserialize)]

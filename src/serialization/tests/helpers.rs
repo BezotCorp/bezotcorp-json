@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/serialization/tests/helpers.rs
 use crate::Json;
 use crate::serialization::helpers::{json_to_string, serialize_to_json};
 type TestResult = crate::JsonResult<()>;

@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/json_visitor.rs
 use crate::Json;
 use crate::JsonError;
 use crate::json_visitor::JsonVisitor;

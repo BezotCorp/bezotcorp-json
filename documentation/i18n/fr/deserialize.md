@@ -1,6 +1,6 @@
 # deserialize (FR)
 
-Langue : [English](../../deserialize.md) | **Francais**
+Langue : [English](../../deserialize.md) | **Français**
 
 ## Statut
 

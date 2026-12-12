@@ -1,6 +1,6 @@
 # error (FR)
 
-Langue : [English](../../error.md) | **Francais**
+Langue : [English](../../error.md) | **Français**
 
 ## Statut
 

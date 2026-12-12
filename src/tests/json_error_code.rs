@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/json_error_code.rs
 use crate::json_error_code::*;
 
 #[test]

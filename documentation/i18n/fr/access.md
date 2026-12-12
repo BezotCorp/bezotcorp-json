@@ -1,6 +1,6 @@
 # access (FR)
 
-Langue : [English](../../access.md) | **Francais**
+Langue : [English](../../access.md) | **Français**
 
 ## Statut
 

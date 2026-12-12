@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/serialization/tests/json_seq_serializer.rs
 use crate::Json;
 use crate::serialization::json_seq_serializer::JsonSeqSerializer;
 type TestResult = crate::JsonResult<()>;

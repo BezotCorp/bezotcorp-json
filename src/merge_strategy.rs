@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/merge_strategy.rs
 /// Merge strategy for combining JSON values.
 ///
 /// Determines how values are combined during a merge.

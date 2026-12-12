@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/macros.rs
 use crate::Json;
 use crate::{json_array, json_object, pjson};
 

@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/json_error.rs
 use std::fmt;
 
 pub use crate::json_error_code::JsonErrorCode;

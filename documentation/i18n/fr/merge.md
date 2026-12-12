@@ -1,6 +1,6 @@
 # merge (FR)
 
-Langue : [English](../../merge.md) | **Francais**
+Langue : [English](../../merge.md) | **Français**
 
 ## Statut
 

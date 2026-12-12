@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/json_access.rs
 use crate::Json;
 use crate::{JsonArray, JsonObject, JsonResult};
 

@@ -1,6 +1,6 @@
 # serialize (FR)
 
-Langue : [English](../../serialize.md) | **Francais**
+Langue : [English](../../serialize.md) | **Français**
 
 ## Statut
 

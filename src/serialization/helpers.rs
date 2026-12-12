@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/serialization/helpers.rs
 use crate::Json;
 use crate::json_error::{JsonError, JsonResult};
 use crate::json_error_code::JsonErrorCode;

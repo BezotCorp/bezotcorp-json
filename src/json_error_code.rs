@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/json_error_code.rs
 #[derive(Debug, Clone, Copy, PartialEq, Eq, serde::Serialize)]
 pub enum JsonErrorCode {
     Serialize,

@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/deserialization/json_deserializable.rs
 use crate::json_error::JsonResult;
 use crate::{Json, parser};
 use serde::de::DeserializeOwned;

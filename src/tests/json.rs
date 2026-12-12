@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/json.rs
 use crate::json::to_json_string_pretty;
 
 #[test]

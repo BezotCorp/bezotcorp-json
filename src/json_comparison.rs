@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/json_diff.rs
 use std::collections::HashMap;
 
 use crate::json::Json;

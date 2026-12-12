@@ -22,7 +22,7 @@ The full list of error codes lives in `JsonErrorCode`. The table below highlight
 ## Example
 
 ```rust
-use common_json::{pjson, JsonAccess, JsonErrorCode};
+use bezotcorp_json::{pjson, JsonAccess, json_error_code::JsonErrorCode};
 
 let data = pjson!({ name: "test" });
 
@@ -43,7 +43,7 @@ assert!(matches!(result, Err(e) if e.code == JsonErrorCode::FieldNotFound));
 ### TypeMismatch Error Example
 
 ```rust
-use common_json::{JsonError, JsonErrorCode};
+use bezotcorp_json::{JsonError, json_error_code::JsonErrorCode};
 
 let err = JsonError::new(JsonErrorCode::TypeMismatch)
     .context("expected string, found number");
@@ -53,7 +53,7 @@ assert!(err.to_string().contains("type mismatch"));
 ### MissingField Error Example
 
 ```rust
-use common_json::{JsonError, JsonErrorCode};
+use bezotcorp_json::{JsonError, json_error_code::JsonErrorCode};
 
 let err = JsonError::new(JsonErrorCode::FieldNotFound).context("username");
 assert!(err.to_string().contains("username"));
@@ -62,7 +62,7 @@ assert!(err.to_string().contains("username"));
 ### IndexOutOfBounds Error Example
 
 ```rust
-use common_json::{JsonError, JsonErrorCode};
+use bezotcorp_json::{JsonError, json_error_code::JsonErrorCode};
 
 let err = JsonError::new(JsonErrorCode::IndexOutOfBounds)
     .context("Index 10 out of bounds for array of length 3");
@@ -71,7 +71,7 @@ let err = JsonError::new(JsonErrorCode::IndexOutOfBounds)
 ### Custom Error Example
 
 ```rust
-use common_json::{JsonError, JsonErrorCode};
+use bezotcorp_json::{JsonError, json_error_code::JsonErrorCode};
 
 let err = JsonError::new(JsonErrorCode::Custom).context("Invalid user configuration");
 ```

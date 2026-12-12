@@ -1,6 +1,6 @@
 # json_object_builder (FR)
 
-Langue : [English](../../json_object_builder.md) | **Francais**
+Langue : [English](../../json_object_builder.md) | **Français**
 
 ## Statut
 

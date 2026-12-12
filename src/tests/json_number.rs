@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/json_number.rs
 use crate::JsonNumber;
 
 #[test]
