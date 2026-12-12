@@ -1,0 +1,10 @@
+[package]
+name = "common_json"
+version = "0.1.0"
+edition = "2024"
+description = "A library for common JSON utilities."
+license = "Apache-2.0"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+common_parsing = { path = "../common_parsing" }
