@@ -1,6 +1,6 @@
 # macros (FR)
 
-Langue : [English](../../macros.md) | **Francais**
+Langue : [English](../../macros.md) | **Français**
 
 ## Statut
 

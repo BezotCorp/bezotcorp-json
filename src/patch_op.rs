@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/patch_op.rs
 use crate::Json;
 
 /// JSON patch operation (RFC 6902 style).

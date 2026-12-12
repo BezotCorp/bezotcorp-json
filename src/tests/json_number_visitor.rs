@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/json_number_visitor.rs
 use crate::json_number::JsonNumber;
 use crate::json_number_visitor::JsonNumberVisitor;
 use serde::de::Visitor;

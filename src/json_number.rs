@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/json_number.rs
 use serde::de::{Deserialize, Deserializer};
 use serde::ser::{Serialize, Serializer};
 

@@ -1,6 +1,6 @@
 # json_array_builder (FR)
 
-Langue : [English](../../json_array_builder.md) | **Francais**
+Langue : [English](../../json_array_builder.md) | **Français**
 
 ## Statut
 

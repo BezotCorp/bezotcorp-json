@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/patch_op.rs
 use crate::Json;
 use crate::patch_op::*;
 

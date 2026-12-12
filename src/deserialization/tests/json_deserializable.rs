@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/deserialization/tests/json_deserializable.rs
 #[cfg(test)]
 mod tests {
     use crate::deserialization::{from_json, from_str};

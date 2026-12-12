@@ -18,7 +18,7 @@ This module provides traits and builders for navigating and constructing JSON st
 The `JsonAccess` trait allows navigating nested structures with the `get_path` method:
 
 ```rust
-use common_json::{pjson, JsonAccess};
+use bezotcorp_json::{pjson, JsonAccess};
 
 let data = pjson!({
     user: {
@@ -42,7 +42,7 @@ assert_eq!(data.get_path("tags[1]").expect("Missing 'tags[1]'").as_str(), Some("
 The `as_*_strict()` methods return an error if the type does not match, instead of returning `None`:
 
 ```rust
-use common_json::{pjson, JsonAccess, JsonErrorCode};
+use bezotcorp_json::{pjson, JsonAccess, json_error_code::JsonErrorCode};
 
 let data = pjson!({ count: 42 });
 
@@ -65,7 +65,7 @@ assert!(matches!(err, Err(e) if e.code == JsonErrorCode::TypeMismatch));
 The builders allow constructing JSON in a readable way:
 
 ```rust
-use common_json::{JsonObjectBuilder, JsonArrayBuilder};
+use bezotcorp_json::{json_object_builder::JsonObjectBuilder, json_array_builder::JsonArrayBuilder};
 
 let obj = JsonObjectBuilder::new()
     .field("name", "Alice")
@@ -101,7 +101,7 @@ The `JsonAccessMut` trait allows modifying JSON objects and arrays directly.
 ### Usage Example
 
 ```rust
-use common_json::{pjson, JsonAccessMut};
+use bezotcorp_json::{pjson, JsonAccess, JsonAccessMut};
 
 let mut data = pjson!({ "name": "Alice", "tags": ["admin"] });
 

@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/deserialization/tests/json_seq_access.rs
 use crate::Json;
 use crate::deserialization::json_seq_access::*;
 use serde::de::SeqAccess;

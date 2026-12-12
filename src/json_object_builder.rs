@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/json_object_builder.rs
 use crate::{Json, JsonMap};
 
 /// Fluent builder for constructing JSON objects.

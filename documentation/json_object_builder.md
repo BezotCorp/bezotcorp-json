@@ -16,7 +16,7 @@ Allows constructing JSON objects in a readable and type-safe manner.
 ## Example
 
 ```rust
-use common_json::{JsonObjectBuilder, JsonAccess};
+use bezotcorp_json::{json_object_builder::JsonObjectBuilder, JsonAccess};
 
 let user = JsonObjectBuilder::new()
     .field("name", "Alice")

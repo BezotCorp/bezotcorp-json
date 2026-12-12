@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/serialization/tests/json_struct_variant_serializer.rs
 use crate::Json;
 use crate::serialization::json_struct_variant_serializer::JsonStructVariantSerializer;
 type TestResult = crate::JsonResult<()>;

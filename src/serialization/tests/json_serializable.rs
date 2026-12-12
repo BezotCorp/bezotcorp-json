@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/serialization/tests/json_serializable.rs
 #[cfg(test)]
 mod tests {
     use crate::JsonSerializable;

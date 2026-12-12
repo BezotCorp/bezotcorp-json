@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/json_access_mut.rs
 use crate::{JsonResult, json::Json};
 
 pub trait JsonAccessMut {

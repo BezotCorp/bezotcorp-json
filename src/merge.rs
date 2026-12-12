@@ -1,6 +1,4 @@
-// projects/libraries/common_json/src/merge.rs
 use crate::Json;
-use crate::json_comparison::JsonComparison;
 use crate::merge_strategy::MergeStrategy;
 use crate::value::JsonMap;
 
@@ -8,60 +6,40 @@ use crate::value::JsonMap;
 ///
 /// # Strategies
 ///
-/// - `Replace`: Simply returns `source`
-/// - `DeepMerge`: Recursively merges objects
-/// - `Concat`: Like `DeepMerge` but concatenates arrays
+/// - `Replace` returns the source value.
+/// - `DeepMerge` recursively merges objects and replaces other values.
+/// - `Concat` recursively merges objects and concatenates arrays.
+///
+/// Object fields absent from the source are preserved during recursive
+/// merges. Explicit null values replace existing values.
 pub fn merge(target: &Json, source: &Json, strategy: MergeStrategy) -> Json {
-    let comparison = JsonComparison::compare(target, source);
-    match strategy {
-        MergeStrategy::Replace => source.clone(),
-        MergeStrategy::DeepMerge => deep_merge(target, comparison),
-        MergeStrategy::Concat => concat_merge(target, comparison),
+    if strategy == MergeStrategy::Replace {
+        return source.clone();
     }
-}
 
-/// Applies a deep merge based on the `JsonComparison`.
-fn deep_merge(target: &Json, comparison: JsonComparison) -> Json {
-    match target {
-        Json::Object(target_map) => {
+    match (target, source) {
+        (Json::Object(target_map), Json::Object(source_map)) => {
             let mut result = target_map.clone();
-            for (key, diff) in comparison.object_differences {
-                let merged_value = match diff.value_difference {
-                    Some((_, updated)) => updated,
-                    None => deep_merge(target_map.get(&key).unwrap_or(&Json::Null), diff),
+
+            for (key, value) in source_map {
+                let merged = match target_map.get(key) {
+                    Some(existing) => merge(existing, value, strategy),
+                    None => value.clone(),
                 };
-                result.insert(key, merged_value);
+
+                result.insert(key.clone(), merged);
             }
+
             Json::Object(result)
         }
-        _ => target.clone(),
-    }
-}
-
-/// Applies a concatenation merge based on the `JsonComparison`.
-fn concat_merge(target: &Json, comparison: JsonComparison) -> Json {
-    match target {
-        Json::Object(target_map) => {
-            let mut result = target_map.clone();
-            for (key, diff) in comparison.object_differences {
-                let merged_value = match diff.value_difference {
-                    Some((_, updated)) => updated,
-                    None => concat_merge(target_map.get(&key).unwrap_or(&Json::Null), diff),
-                };
-                result.insert(key, merged_value);
-            }
-            Json::Object(result)
-        }
-        Json::Array(target_arr) => {
-            let mut result = target_arr.clone();
-            for diff in comparison.array_differences {
-                if let Some((_, updated)) = diff.value_difference {
-                    result.push(updated);
-                }
-            }
+        (Json::Array(target_array), Json::Array(source_array))
+            if strategy == MergeStrategy::Concat =>
+        {
+            let mut result = target_array.clone();
+            result.extend(source_array.iter().cloned());
             Json::Array(result)
         }
-        _ => target.clone(),
+        _ => source.clone(),
     }
 }
 

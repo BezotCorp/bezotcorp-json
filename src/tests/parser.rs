@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/parser.rs
 use crate::Json;
 use crate::parser::{parse_bytes, parse_reader, parse_str};
 

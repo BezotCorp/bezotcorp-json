@@ -27,7 +27,7 @@ This module provides tools for serializing data into JSON, with two main approac
 The [`JsonSerializable`] trait is automatically implemented for any type implementing `serde::Serialize`. Both approaches are equivalent:
 
 ```rust
-use common_json::{to_string, JsonSerializable};
+use bezotcorp_json::{to_string, JsonSerializable};
 use serde::Serialize;
 
 #[derive(Serialize)]
@@ -45,7 +45,7 @@ let s2 = user.to_json_string().expect("Failed to serialize user to JSON string")
 ### Full Example
 
 ```rust
-use common_json::{to_json, to_string, to_string_pretty, to_bytes, JsonSerializable, JsonAccess};
+use bezotcorp_json::{to_json, to_string, to_string_pretty, to_bytes, JsonSerializable, JsonAccess};
 use serde::Serialize;
 
 #[derive(Serialize)]

@@ -21,7 +21,7 @@ Builders allow creating JSON values explicitly without relying on internal imple
 ### Examples
 
 ```rust
-use common_json::value::*;
+use bezotcorp_json::value::*;
 
 let obj = object();           // {}
 let arr = array();            // []

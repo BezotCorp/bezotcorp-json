@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/serialization/json_serializable.rs
 use crate::{
     Json,
     json_error::{JsonError, JsonResult},

@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/deserialization/json_variant_access.rs
 use crate::{Json, json_error::JsonError};
 use serde::de::{DeserializeSeed, VariantAccess, Visitor};
 

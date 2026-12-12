@@ -1,6 +1,6 @@
 # value (FR)
 
-Langue : [English](../../value.md) | **Francais**
+Langue : [English](../../value.md) | **Français**
 
 ## Statut
 

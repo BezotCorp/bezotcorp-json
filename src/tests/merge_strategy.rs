@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/tests/merge_strategy.rs
 use crate::merge_strategy::*;
 
 #[test]

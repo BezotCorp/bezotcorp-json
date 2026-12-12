@@ -1,6 +1,5 @@
 //! JSON construction macros optimized for performance.
 //!
-// projects/libraries/common_json/src/macros.rs
 #[macro_export]
 macro_rules! pjson {
     // NULL

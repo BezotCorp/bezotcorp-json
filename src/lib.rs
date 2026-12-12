@@ -1,8 +1,16 @@
-//! # common_json
+//! JSON parsing, serialization, deserialization, merging, and structured value manipulation for Rust.
 //!
-//! Comprehensive JSON library for Rust, with ergonomic APIs,
-//! rich error handling, and powerful utilities.
-// projects/libraries/common_json/src/lib.rs
+//! # Example
+//!
+//! ```
+//! use bezotcorp_json::parse_str;
+//!
+//! let input = r#"{"name":"BezotCorp","active":true}"#;
+//!
+//! let value = parse_str(input);
+//!
+//! assert!(value.is_ok());
+//! ```
 
 pub mod access;
 pub mod deserialization;

@@ -17,7 +17,7 @@ Allows constructing JSON arrays in a readable and type-safe manner.
 ## Example
 
 ```rust
-use common_json::JsonArrayBuilder;
+use bezotcorp_json::json_array_builder::JsonArrayBuilder;
 
 let arr = JsonArrayBuilder::new()
     .element(1)

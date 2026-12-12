@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/json.rs
 use serde::Deserialize;
 use serde::Deserializer;
 use serde::Serialize;

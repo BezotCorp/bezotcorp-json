@@ -3,15 +3,15 @@
 version = 4
 
 [[package]]
-name = "common_json"
+name = "bezotcorp-json"
 version = "0.1.0"
 dependencies = [
- "common_parsing",
+ "bezotcorp-parsing",
  "serde",
 ]
 
 [[package]]
-name = "common_parsing"
+name = "bezotcorp-parsing"
 version = "0.1.0"
 
 [[package]]

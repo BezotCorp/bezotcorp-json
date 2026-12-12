@@ -1,12 +1,12 @@
 # Table of Contents
 
-Language: **English** | [Francais](i18n/fr/TOC.md)
+Language: **English** | [Français](i18n/fr/TOC.md)
 
 This document provides an overview of all documentation files in this directory.
 
 ## Reference
 
-- [Back to common_json README](../README.md): Main library documentation and usage guide
+- [Back to bezotcorp-json README](../README.md): Main library documentation and usage guide
 - [Access](access.md): JSON path-based access documentation
 - [Deserialize](deserialize.md): Deserialization guide
 - [Error Handling](error.md): Error handling documentation

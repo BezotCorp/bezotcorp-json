@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/serialization/tests/key_serializer.rs
 use crate::json_error::JsonError;
 use crate::json_error_code::JsonErrorCode;
 use crate::serialization::key_serializer::KeySerializer;

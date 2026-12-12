@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/json_array_builder.rs
 use crate::json::Json;
 
 /// Fluent builder for constructing JSON arrays.

@@ -1,17 +1,52 @@
-# README (FR)
+# bezotcorp-json
 
-This file is a French translation of the English documentation. If it becomes outdated, refer to the English version.
+[English](../../README.md) · **Français**
 
-Langue : [English](../../README.md) | **Francais**
+Analyse, sérialisation, désérialisation, fusion et manipulation de données JSON en Rust.
 
-Ce document est la version francaise de [../../README.md](../../README.md)
-La version anglaise reste la source canonique pour le contenu technique.
+## Installation
 
-## Portee
+```toml
+[dependencies]
+bezotcorp-json = "0.1.0"
+```
 
-- Cette version conserve la meme intention fonctionnelle que la version anglaise.
-- En cas de divergence, la version anglaise fait foi.
+## Exemple
 
-## Source canonique
+```rust
+use bezotcorp_json::parse_str;
 
-- [Version anglaise](../../README.md)
+let input = r#"{"name":"BezotCorp","active":true}"#;
+
+let value = parse_str(input);
+
+assert!(value.is_ok());
+```
+
+## Fonctionnalités
+
+- Analyser des chaînes, des octets et des flux JSON.
+- Sérialiser et désérialiser des types compatibles avec Serde.
+- Construire des objets et tableaux JSON.
+- Consulter et modifier des valeurs imbriquées.
+- Fusionner et comparer des structures JSON.
+- Aplatir et reconstruire des structures de données.
+- Construire des valeurs JSON avec des macros.
+
+## Types principaux
+
+| Type            | Utilisation                      |
+| --------------- | -------------------------------- |
+| `Json`          | Représentation d’une valeur JSON |
+| `JsonAccess`    | Accès en lecture                 |
+| `JsonAccessMut` | Accès en modification            |
+| `MergeStrategy` | Stratégie de fusion              |
+| `JsonError`     | Gestion des erreurs              |
+
+## Documentation
+
+- [Documentation](../../documentation/TOC.md)
+
+## Licence
+
+[Apache-2.0](../../LICENSE)

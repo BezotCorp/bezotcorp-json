@@ -1,4 +1,3 @@
-// projects/libraries/common_json/src/deserialization/tests/json_variant_access.rs
 use crate::Json;
 use crate::deserialization::json_variant_access::*;
 use serde::de::VariantAccess;
